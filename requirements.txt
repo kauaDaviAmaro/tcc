@@ -1,0 +1,10 @@
+pdfplumber
+openai
+python-dotenv
+streamlit
+streamlit-annotated-text
+torch
+transformers
+datasets
+seqeval
+evaluate
